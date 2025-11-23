@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTrackerApi", "ExpenseTrackerApi\ExpenseTrackerApi.csproj", "{0AFF7A14-8CB9-4141-B6B5-5550227D8293}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infra", "Infra\Infra.csproj", "{C8FA50D9-CE5D-4A29-AB93-1F8CA5A545AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0AFF7A14-8CB9-4141-B6B5-5550227D8293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AFF7A14-8CB9-4141-B6B5-5550227D8293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AFF7A14-8CB9-4141-B6B5-5550227D8293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AFF7A14-8CB9-4141-B6B5-5550227D8293}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8FA50D9-CE5D-4A29-AB93-1F8CA5A545AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8FA50D9-CE5D-4A29-AB93-1F8CA5A545AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8FA50D9-CE5D-4A29-AB93-1F8CA5A545AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8FA50D9-CE5D-4A29-AB93-1F8CA5A545AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD01DA2B-53AD-44A9-A531-D3987F25B958}
+	EndGlobalSection
+EndGlobal

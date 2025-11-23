@@ -1,0 +1,132 @@
+[
+  {
+    "Id": 1,
+    "UserName": "gael",
+    "Password": "VgKvOagHE0QfPU6Lrd0cyei/wpjU+mft7ZVhWwGYWVrwZ4fUfm5IR1Sdw0ppbl/k8LoEAA==",
+    "Role": "SuperAdmin",
+    "Categories": [
+      {
+        "Id": 1,
+        "Name": "Utilities",
+        "Expenses": [
+          {
+            "Id": 101,
+            "Description": "Electricity Bill 1",
+            "Amount": 100.50,
+            "Date": "2025-01-05T00:00:00"
+          },
+          {
+            "Id": 102,
+            "Description": "Water Bill",
+            "Amount": 28.40,
+            "Date": "2025-01-10T00:00:00"
+          },
+          {
+            "Id": 103,
+            "Description": "Internet Subscription",
+            "Amount": 49.99,
+            "Date": "2025-01-15T00:00:00"
+          },
+          {
+            "Id": 104,
+            "Description": "Lidl Groceries",
+            "Amount": 45.00,
+            "Date": "2025-01-16T00:00:00"
+          }
+        ]
+      },
+      {
+        "Id": 2,
+        "Name": "Groceries",
+        "Expenses": [
+          {
+            "Id": 201,
+            "Description": "Weekly Supermarket Trip",
+            "Amount": 115.60,
+            "Date": "2025-01-04T00:00:00"
+          },
+          {
+            "Id": 202,
+            "Description": "Vegetable Market",
+            "Amount": 34.20,
+            "Date": "2025-01-08T00:00:00"
+          },
+          {
+            "Id": 203,
+            "Description": "Warehouse Bulk Items",
+            "Amount": 198.00,
+            "Date": "2025-01-12T00:00:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "UserName": "sarah_smith",
+    "Password": "ZS8aBnGpWn6kM0KZtHp99JOZGKIRcV/71PCkh8V0Kt/Gfq6NyReOmXmIulS2AKbq8LoEAA==",
+    "Role": "User",
+    "Categories": [
+      {
+        "Id": 3,
+        "Name": "Transportation",
+        "Expenses": [
+          {
+            "Id": 301,
+            "Description": "Fuel Refill",
+            "Amount": 52.10,
+            "Date": "2025-01-06T00:00:00"
+          },
+          {
+            "Id": 302,
+            "Description": "Parking Fees",
+            "Amount": 14.00,
+            "Date": "2025-01-09T00:00:00"
+          },
+          {
+            "Id": 303,
+            "Description": "Oil Change",
+            "Amount": 78.90,
+            "Date": "2025-01-11T00:00:00"
+          }
+        ]
+      },
+      {
+        "Id": 4,
+        "Name": "Entertainment",
+        "Expenses": [
+          {
+            "Id": 401,
+            "Description": "Streaming Subscription",
+            "Amount": 12.99,
+            "Date": "2025-01-02T00:00:00"
+          },
+          {
+            "Id": 402,
+            "Description": "Movie Theater",
+            "Amount": 27.50,
+            "Date": "2025-01-15T00:00:00"
+          }
+        ]
+      },
+      {
+        "Id": 5,
+        "Name": "Fitness",
+        "Expenses": [
+          {
+            "Id": 501,
+            "Description": "Gym Membership",
+            "Amount": 35.00,
+            "Date": "2025-01-01T00:00:00"
+          },
+          {
+            "Id": 502,
+            "Description": "Protein Powder",
+            "Amount": 24.80,
+            "Date": "2025-01-10T00:00:00"
+          }
+        ]
+      }
+    ]
+  }
+]
